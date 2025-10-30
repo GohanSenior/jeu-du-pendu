@@ -1,0 +1,47 @@
+h1 {
+    text-align: center;
+}
+
+.pendu {
+    display: flex;
+    justify-content: center;
+}
+
+#board > p {
+    text-align: center;
+    font-size: 50px;
+}
+
+#keyboard {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#keyboard > button {
+    width: 50px;
+    height: 65px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin: 5px;
+    background-color: #f4b60b;
+}
+
+#keyboard > button:hover {
+    background-color: black;
+    color: #f4b60b;
+}
+
+#keyboard > button:disabled {
+    background-color: #f2d480;
+}
+
+#message-id {
+    text-align: center;
+    font-size: 20px;
+}
+
+#image-pendu {
+    width: 400px;
+    height: 400px;
+}
